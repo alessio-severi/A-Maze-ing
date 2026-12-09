@@ -1,0 +1,14 @@
+[flake8]
+# Skip the virtual environments, whatever their name: their libraries live
+# in a directory called `site-packages`, and `virtualenv` also adds the
+# script `activate_this.py`. `build/` may hold a copy of the package.
+# `venv` and `.venv*` skip everything inside the environments of the
+# project folder: `venv`, `.venv` and `.venv-mazegen`.
+# `extend-exclude` keeps the default exclusions of flake8 (`.git`,
+# `__pycache__`, ...).
+extend-exclude =
+    site-packages,
+    activate_this.py,
+    build,
+    venv,
+    .venv*
