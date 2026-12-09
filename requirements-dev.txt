@@ -1,0 +1,20 @@
+# Development tools of the application. The versions are the same as in the
+# `dev` extra of pyproject.toml (which also includes `build`, used only to
+# rebuild the `mazegen` archive).
+
+# The type checker needs the libraries of the application, otherwise it
+# cannot check menu/view.py.
+-r requirements.txt
+
+# Checks the docstrings (rules D and DOC, configured in pyproject.toml).
+ruff==0.16.9
+
+# Style checker (configured in .flake8).
+flake8==7.4.1  # 7.5.0 needs Python 3.11 or later
+
+# Type checker. Its options are given on the command line: the flags that
+# the subject asks for (`make lint`) or `--strict` (`make lint-strict`).
+mypy==2.4.1
+
+# Runs the examples in the docstrings (configured in pyproject.toml).
+pytest==9.2.0

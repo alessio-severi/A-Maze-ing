@@ -1,0 +1,13 @@
+# Runtime dependencies of the application (a_maze_ing.py).
+# The reusable package `mazegen` needs none: see pyproject.toml.
+
+# Terminal menu. menu/view.py uses private TextArea attributes (such as
+# `_highlights`), so it is pinned to the version it was tested with.
+textual==8.2.8
+
+# Imported directly by menu/view.py (rich.text, rich.style).
+rich==15.0.0
+
+# Provides `Required`, missing from `typing` on Python 3.10
+# (nio/rendering.py).
+typing_extensions==4.16.0

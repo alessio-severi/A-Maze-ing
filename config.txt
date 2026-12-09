@@ -1,0 +1,62 @@
+# A-Maze-ing configuration file.
+#
+# One KEY=VALUE pair per line, with a single "=" and no space immediately
+# before or after it. Spaces at the start and at the end of a line are
+# ignored. A "#" starts a comment, which runs to the end of the line. Every
+# key below is mandatory. The keys and their accepted values are described in
+# README.md.
+
+# [BASIC_CONFIG]
+
+# Size of the maze, in cells: integers from 1 to 500.
+WIDTH=45
+HEIGHT=25
+
+# Entry and exit as x,y: x counts the columns from the left and y the rows
+# from the top, both from 0. They must be different, inside the maze and not
+# on a cell of the 42 pattern.
+ENTRY=4,20
+EXIT=39,2
+
+# Output file: a path that ends in .txt. An existing file is overwritten.
+OUTPUT_FILE=maze.txt
+
+# True: perfect maze (one path between two cells). False: maze with cycles,
+# usable as a board for a Pac-Man-like game.
+PERFECT=False
+
+# Seed of the random numbers (integer): the same seed and the same actions
+# give the same sequence of mazes.
+SEED=42
+
+# Target number of images per second of the animations (integer above 0; the
+# number of images per second actually reached depends on this target and on
+# the speed of execution of the program).
+FPS=50
+
+# Format of the figure and padding of the drawing area: the accepted values
+# are listed in README.md.
+FIGURE_SIZE=LARGE
+PADDING_TOP=0.2
+PADDING_BOTTOM=0.2
+PADDING_LEFT=0.2
+PADDING_RIGHT=0.2
+
+# Example of a maze too small for the 42 pattern, which needs at least 11
+# columns and 7 rows: the application reports it and goes on without the
+# pattern. To try it, replace the keys above with:
+#   WIDTH=3
+#   HEIGHT=2
+#   ENTRY=0,1
+#   EXIT=0,0
+
+# [CUSTOM_THEME]
+
+# Colours of the theme "Custom" of the menu: names of the colour table in
+# README.md. The colours of the elements drawn must be all different.
+FIGURE_COLOR=GT_DARK
+WALLS_COLOR=GT_GREEN
+PATTERN_42_COLOR=IVORY
+PATH_COLOR=GT_LIME
+ENTRY_COLOR=GOLD
+EXIT_COLOR=CORAL

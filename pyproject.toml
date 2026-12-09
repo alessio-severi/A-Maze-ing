@@ -1,0 +1,182 @@
+# Copyright (C) 2026 Alessio Severi
+# SPDX-License-Identifier: GPL-3.0-only
+
+# Packaging of the reusable maze generator.
+#
+# Only the `mazegen` package is distributed. a_maze_ing.py, theme.py and the
+# packages of the application (graphics, graphics_utils, menu, nio) stay out
+# of the source archive; the libraries they import are listed in
+# requirements.txt.
+#
+# Rebuild the source archive in a virtual environment of its own. It needs
+# Python 3.10 or later. To see which one `python3` is, and which `python3`
+# programs the computer has:
+#
+#   python3 --version
+#   which -a python3
+#
+# If `python3` is older, use the command of a newer one (for example
+# `python3.12`) in place of `python3` below; an environment created with an
+# older Python must be deleted and created again. Run the commands from the
+# folder that contains `pyproject.toml` (the root of the repository); the
+# environment can be anywhere (`.venv-mazegen` is only an example):
+#
+#   python3 -m venv .venv-mazegen
+#   source .venv-mazegen/bin/activate
+#   pip install build==1.6.1
+#   python -m build --sdist
+#
+# The file is written in `dist/`. The build also leaves a `mazegen.egg-info/`
+# folder next to `pyproject.toml`: it is temporary data, and the archive
+# already contains its own copy. If you do not want it, delete it:
+#
+#   rm -rf mazegen.egg-info
+#
+# To try the package, install it:
+#
+#   pip install dist/mazegen-1.2.0.tar.gz
+#
+# Or, to try it and also run the checks, this single command installs the
+# package together with the tools listed below (the `dev` extra):
+#
+#   pip install "dist/mazegen-1.2.0.tar.gz[dev]"
+#
+# The package is installed inside the environment, in the folder
+# `.venv-mazegen/lib/python3.X/site-packages/mazegen`, where `3.X` is the
+# version of Python of the environment. To see where, run
+# `pip show -f mazegen`.
+#
+# To check that Python imports the installed copy, and not a `mazegen` folder
+# in the current directory, run it in isolated mode (`-I`). It prints where
+# the package is imported from:
+#
+#   python -I -c "import mazegen; print(mazegen.__file__)"
+#
+# Checks on the contents of the archive, with the tools of the `dev` extra.
+# The archive contains its own copy of `pyproject.toml`, where Ruff finds its
+# settings. mypy gets its options from the command line, and flake8 does not
+# read `pyproject.toml`: the archive has no `.flake8`, so it runs with its
+# default settings.
+#
+# Extract the archive into the environment folder, which creates
+# `.venv-mazegen/mazegen-1.2.0`, and enter the extracted folder. Delete that
+# folder first, in case an earlier extraction left files that the archive no
+# longer contains:
+#
+#   rm -rf .venv-mazegen/mazegen-1.2.0
+#   tar xzf dist/mazegen-1.2.0.tar.gz -C .venv-mazegen
+#   rm -rf dist
+#   cd .venv-mazegen/mazegen-1.2.0
+#
+# Check the package: style (flake8), types (mypy), docstrings (Ruff) and
+# the doctests, the examples in the docstrings (pytest):
+#
+#   flake8 mazegen
+#   mypy mazegen --strict
+#   ruff check mazegen
+#   pytest
+#
+
+
+[build-system]
+# `license` as an SPDX expression and `license-files` (PEP 639) are
+# supported from setuptools 77.
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "mazegen"
+version = "1.2.0"  # keep in sync with __version__ in mazegen/__init__.py
+description = "Standalone maze generation and solving package."
+readme = "README_MAZEGEN.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-only"
+license-files = ["LICENSE.md"]
+
+# Authors of the package. The role of each one is described in the section
+# "Authors" of README_MAZEGEN.md.
+authors = [
+    {name = "Alessio Severi"},
+    {name = "James Gonzales Oyolo"},
+]
+
+# The package relies on the standard library only.
+dependencies = []
+
+# Search words and standard labels (trove classifiers) for package indexes
+# such as PyPI. They are only metadata: they do not change how the package
+# is installed or run. The license is not listed among the classifiers
+# because `license` above already declares it.
+keywords = ["maze", "maze generator", "maze solver", "pathfinding"]
+classifiers = [
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Games/Entertainment",
+    "Typing :: Typed",
+]
+
+
+[project.optional-dependencies]
+# Tools to check and rebuild the package. ruff, flake8 and mypy are pinned
+# to the same versions as in requirements-dev.txt.
+dev = [
+    "build==1.6.1",
+    "ruff==0.16.9",
+    "flake8==7.4.1",  # 7.5.0 needs Python 3.11 or later
+    "mypy==2.4.1",
+    "pytest==9.2.0"
+]
+
+
+[tool.setuptools]
+# Explicit list: the root of the repository also holds the packages of the
+# application, and setuptools cannot choose between them on its own.
+packages = ["mazegen", "mazegen.pattern_preset"]
+
+
+[tool.setuptools.package-data]
+# PEP 561 marker: the type hints of the package are visible to the type
+# checker of the projects that install it.
+mazegen = ["py.typed"]
+
+
+[tool.ruff]
+# Precaution: `build/` may hold a copy of the package. `virtualenv` adds the
+# script `activate_this.py` to its environments.
+extend-exclude = ["build", "activate_this.py"]
+
+
+[tool.ruff.lint]
+# D: form and presence of the docstrings. DOC: consistency between the
+# docstrings and the code (rules still in preview).
+preview = true
+select = ["D", "DOC"]
+
+# D202: blank line after the docstring of a function (style choice).
+ignore = ["D202"]
+
+
+[tool.ruff.lint.pydocstyle]
+# The docstrings follow the NumPy style.
+convention = "numpy"
+
+
+[tool.mypy]
+# `mypy .` must not descend into `build/`: a copy of the package there is
+# reported as a duplicate module and stops the check. Environments created
+# with `venv` are already skipped by mypy; `virtualenv` also adds the
+# script `activate_this.py`, which is skipped here.
+exclude = ["^build/", "(^|/)activate_this\\.py$"]
+
+# The options of the checks are not set here: the flags that the subject asks
+# for, or `--strict`, are given on the command line.
+
+
+[tool.pytest.ini_options]
+# Run the doctests of the package (the examples in the docstrings) and do
+# not leave a `.pytest_cache` folder behind.
+addopts = "--doctest-modules -p no:cacheprovider"
+testpaths = ["mazegen"]
