@@ -1,0 +1,32 @@
+# Bytecode that Python writes when it imports a module.
+__pycache__/
+
+# Caches of the tools (mypy, ruff, pytest).
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Virtual environments: `.venv`, `.venv-mazegen`, `.venv-run` and `venv`.
+.venv*/
+venv/
+
+# Files that building the package creates. The archive `mazegen-*.tar.gz`
+# at the root of the repository is not here: it must be committed.
+dist/
+build/
+*.egg-info/
+
+# Output file of the application (`OUTPUT_FILE` in `config.txt`).
+maze.txt
+
+# Files that the systems and the editors of the team create: macOS,
+# Windows (also under WSL), vim and Visual Studio Code.
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+*.swp
+.vscode/
+
+# Local material that is not part of the delivery.
+subject/
