@@ -1,3 +1,5 @@
+![Score](https://img.shields.io/badge/Score-125%2F100-brightgreen)
+
 *This project has been created as part of the 42 curriculum by aseveri,
 elvigonz.*
 
