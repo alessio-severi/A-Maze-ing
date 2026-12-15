@@ -1922,15 +1922,13 @@ Nello sviluppo sono stati usati questi strumenti:
 È stata usata l'intelligenza artificiale (un assistente IA) per le attività
 seguenti:
 
-* impaginazione dei file README;
-* controllo degli errori di battitura nei docstring e nei file README;
+* controllo degli errori di battitura nei docstring e nei file README
+  (i cui contenuti sono stati interamente redatti dall’autore);
 * controlli del progetto a ogni sua modifica: ricerche nei file del progetto,
   per verificare che gli altri file non seguano ancora la versione precedente,
   per esempio che i nomi dei metodi siano aggiornati;
 * generazione delle immagini SVG della [tabella dei colori](#colors)
   (`docs/colors/`).
-
-I contenuti dei docstring e dei file README sono scritti dall'autore.
 
 ## Licenza del progetto
 
