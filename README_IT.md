@@ -1,3 +1,5 @@
+![Score](https://img.shields.io/badge/Score-125%2F100-brightgreen)
+
 *Questo progetto è stato creato nell'ambito del curriculum di 42 da aseveri,
 elvigonz.*
 
