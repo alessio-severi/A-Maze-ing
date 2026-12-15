@@ -1875,9 +1875,8 @@ The following tools were used in the development:
 
 Artificial intelligence (an AI assistant) was used for the following tasks:
 
-* check for typos in the docstrings and in the README files;
-  the contents of the docstrings and of the README files are written by the
-  author.
+* check for typos in the docstrings and in the README files
+  (whose contents were entirely written by the author).
 * checks of the project each time it is modified: searches in the files of
   the project, to verify that the other files do not still follow the previous
   version, for example that the names of the methods are up to date;
