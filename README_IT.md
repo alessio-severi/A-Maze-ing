@@ -1927,7 +1927,7 @@ Nello sviluppo sono stati usati questi strumenti:
 seguenti:
 
 * controllo degli errori di battitura nei docstring e nei file README
-  (i cui contenuti sono stati interamente redatti dall’autore);
+  (i cui contenuti sono stati interamente redatti dall'autore);
 * controlli del progetto a ogni sua modifica: ricerche nei file del progetto,
   per verificare che gli altri file non seguano ancora la versione precedente,
   per esempio che i nomi dei metodi siano aggiornati;
