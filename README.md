@@ -334,8 +334,8 @@ keys for the drawing and the animation.
       <td><code>CORAL</code></td></tr>
 </table>
 
-The six colours define the theme *Custom* of the menu; the other seven
-themes have predefined colours (see [Themes](#themes)).
+The six colours define the theme *Custom* of the figure that contains the maze;
+the other seven themes have predefined colours (see [Themes](#themes)).
 
 ### The 42 pattern
 
@@ -403,7 +403,7 @@ PADDING_RIGHT=0.2
 
 # [CUSTOM_THEME]
 
-# Colours of the theme "Custom" of the menu: names of the colour table in
+# Colours of the theme "Custom" of the figure: names of the colour table in
 # README.md. The colours of the elements drawn must be all different.
 FIGURE_COLOR=GT_DARK
 WALLS_COLOR=GT_GREEN
