@@ -896,6 +896,13 @@ The message of every error is written in red, and that of every warning in
 yellow. The rendering of the maze and the writing of the output file are
 independent of each other: an error of one does not prevent the other.
 
+![Menu with an error of the rendering](docs/menu_error.png)
+
+*The menu after an error of the rendering, here a terminal that is too small:
+the message in red is followed by the one in green, because the writing of the
+output file has no errors. The button "Generate Maze" has the focus, set with
+the mouse, and the drop-down list "Algorithm for the Solver" is open.*
+
 <table>
   <tr><th>Condition</th><th>Behaviour</th></tr>
   <tr><th colspan="2">Errors</th></tr>
