@@ -319,9 +319,9 @@ aggiuntive per il disegno e l'animazione.
   <tr><th colspan="4">Chiavi aggiuntive: disegno (modalità restrict, vedere
       sotto)</th></tr>
   <tr><td><code>FIGURE_SIZE</code></td>
-      <td>Format of the figure: the ratio between its width and its
-          height.</td>
-      <td>A name of the <a href="#figure_size">table below</a>.</td>
+      <td>Formato della figura: il rapporto tra la sua larghezza e la sua
+          altezza.</td>
+      <td>Un nome della <a href="#figure_size">tabella sotto</a>.</td>
       <td><code>LARGE</code></td></tr>
   <tr><td><code>PADDING_TOP</code>, <code>PADDING_BOTTOM</code>,
           <code>PADDING_LEFT</code>, <code>PADDING_RIGHT</code></td>
