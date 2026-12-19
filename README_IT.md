@@ -917,6 +917,13 @@ Il messaggio di ogni errore è scritto in rosso e quello di ogni warning in
 giallo. Il disegno del labirinto e la scrittura del file di output sono
 indipendenti l'uno dall'altra: un errore dell'uno non impedisce l'altra.
 
+![Il menu dopo un errore del disegno](docs/menu_error.png)
+
+*Il menu dopo un errore del disegno, qui un terminale troppo piccolo: il
+messaggio in rosso è seguito da quello in verde, perché la scrittura del file
+di output non presenta errori. Il pulsante "Generate Maze" ha il focus, dato
+con il mouse, e l'elenco a discesa "Algorithm for the Solver" è aperto.*
+
 <table>
   <tr><th>Condizione</th><th>Comportamento</th></tr>
   <tr><th colspan="2">Errori</th></tr>
