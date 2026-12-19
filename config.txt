@@ -52,7 +52,7 @@ PADDING_RIGHT=0.2
 
 # [CUSTOM_THEME]
 
-# Colours of the theme "Custom" of the menu: names of the colour table in
+# Colours of the theme "Custom" of the figure: names of the colour table in
 # README.md. The colours of the elements drawn must be all different.
 FIGURE_COLOR=GT_DARK
 WALLS_COLOR=GT_GREEN
