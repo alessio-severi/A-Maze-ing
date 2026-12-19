@@ -357,6 +357,12 @@ l'applicazione scrive un messaggio di errore, aspetta tre secondi e prosegue
 senza il pattern. L'ingresso e l'uscita non possono trovarsi sulle celle del
 pattern.
 
+![Altri tre labirinti disegnati nel terminale](docs/examples_2.png)
+
+*Schermate di altri tre labirinti disegnati nel terminale, con i temi Nova e
+Giverny (in alto) e Neurodiktyon (in basso). Il labirinto dell'ultimo è largo
+il doppio degli altri e il suo "Wall Width" è 1:1.*
+
 ### Esempio
 
 Il file di configurazione predefinito, `config.txt`:
