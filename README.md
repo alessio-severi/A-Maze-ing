@@ -345,6 +345,12 @@ a maze of at least 11 columns and 7 rows: in a smaller one the application
 writes an error message, waits three seconds and goes on without the
 pattern. The entry and the exit cannot be on the cells of the pattern.
 
+![Three more mazes drawn in the terminal](docs/examples_2.png)
+
+*Screenshots of three more mazes drawn in the terminal, with the themes Nova
+and Giverny (top) and Neurodiktyon (bottom). The maze of the last one is twice
+as wide as the others and its "Wall Width" is 1:1.*
+
 ### Example
 
 The default configuration file, `config.txt`:
