@@ -344,8 +344,9 @@ aggiuntive per il disegno e l'animazione.
       <td><code>CORAL</code></td></tr>
 </table>
 
-I sei colori definiscono il tema *Custom* del menu; gli altri sette temi
-hanno colori predefiniti (vedere [Temi](#temi)).
+I sei colori definiscono il tema *Custom* della figura che contiene il
+labirinto; gli altri sette temi hanno colori predefiniti (vedere
+[Temi](#temi)).
 
 ### Il pattern 42
 
