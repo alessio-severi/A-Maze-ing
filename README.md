@@ -1057,6 +1057,12 @@ result: a maze that is not easy to solve by eye, hence with few dead ends,
 since these can help the human eye to find the shortest path from the entry to
 the exit.
 
+![Animation of the generation of a maze](docs/animation_2.gif)
+
+*Animation in mode 1, with the algorithm Algebraic Traversal, speed 1, the
+theme Galaxy (see [Themes](#themes)) and `PERFECT=True`: the generation of the
+maze.*
+
 **Wilson.** After studying in depth the characteristics of mazes, an existing
 algorithm was chosen to stand beside the first one, so that it would favour
 none of them. The first algorithm aims at a particular visual result; this one,
