@@ -1082,7 +1082,7 @@ umano a trovare il cammino minimo dall'ingresso all'uscita.
 ![Animazione della generazione di un labirinto](docs/animation_2.gif)
 
 *Animazione in modalità 1, con l'algoritmo Algebraic Traversal, velocità 1, il
-tema Galaxy (vedi [Temi](#temi)) e `PERFECT=True`: la generazione del
+tema Galaxy (vedere [Temi](#temi)) e `PERFECT=True`: la generazione del
 labirinto.*
 
 **Wilson.** Dopo aver approfondito le conoscenze sulle caratteristiche dei
