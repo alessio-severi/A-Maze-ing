@@ -1079,6 +1079,12 @@ riguardava il risultato visivo: un labirinto non facilmente risolvibile a
 occhio, quindi con pochi vicoli ciechi, perché questi possono aiutare l'occhio
 umano a trovare il cammino minimo dall'ingresso all'uscita.
 
+![Animazione della generazione di un labirinto](docs/animation_2.gif)
+
+*Animazione in modalità 1, con l'algoritmo Algebraic Traversal, velocità 1, il
+tema Galaxy (vedi [Temi](#temi)) e `PERFECT=True`: la generazione del
+labirinto.*
+
 **Wilson.** Dopo aver approfondito le conoscenze sulle caratteristiche dei
 labirinti, è stato scelto un algoritmo esistente da affiancare al primo
 affinché non ne privilegiasse nessuna. Il primo algoritmo mira a un particolare
